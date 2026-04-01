@@ -4,13 +4,6 @@
     font-family: "Roboto Condensed", sans-serif;
 }
 
-.mainclass{
-    background-image: url('img/Mariohome1page.png.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    min-height: 2000px;
-}
 body{
     background-color: var(--background_color);
     margin: 0;
@@ -22,7 +15,10 @@ body{
     --blue:#2843D1;
     --white:#FFFFFF;
     --background_color: #F6EBCD;
+    --brown: #683503;
 }
+
+/* navigation */
 .mainbar{
     background-color: var(--primary-color) ;
     height: 53px;
@@ -70,6 +66,91 @@ body{
     background-color: var(--blue);
     border: 1px solid var(--white);
 }
+/* main page */
+.mainclass{
+    background-image: url('img/Mariohome1page.png.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 2000px;
+}
+.mainsecondclass{
+    background-image: url('img/secondpagemain.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 1200px; 
+
+   display: flex;
+   justify-content: center ;
+   align-items: center;
+    
+}
+.mainsecondclass h1{
+    font-size: 80px;
+    color: var(--brown);
+    margin-bottom: -30px;
+}
+.mainsecondclass h6{
+    font-size: 60px;
+    color: var(--brown);
+}
+
+.log{
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    flex-direction: column;
+    width: 1200px;
+    gap: -50px;
+}
+.oldlog{
+    background: linear-gradient(to left, var(--white) , var(--primary-color) 1%);
+    height: 80px;
+    width: 150px;
+    font-size: 24px;
+    color: var(--white);
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border: none;
+    margin-right: -5px;
+}
+.newlog{
+    background: linear-gradient(to right, var(--primary-color), var(--white) 1%);
+    height: 80px;
+    width: 150px;
+    font-size: 24px;
+    color: var(--primary-color);
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    border: none;
+}
+.log_main{
+    
+    width: 1500px;
+    height: 500px;
+}
+
+
+.mainthirdclass{
+    background-image: url('img/thirdpageimg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 1800px; 
+}
+
+
+
+
+
+
+
+
+
+
+
+/* 2 page */
 .maingame{
     display: grid;
     grid-template-columns: 600px 1fr;
