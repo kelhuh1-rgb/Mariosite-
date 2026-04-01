@@ -1,0 +1,60 @@
+.mainclass{
+    background-image: url('img/Mariohome1page.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 2000px;
+}
+body{
+    background-color: rgb(83, 141, 192);
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --primary-color:#E80113;
+    --black:#292929;
+    --blue:#2843D1;
+    --white:#FFFFFF;
+}
+.mainbar{
+    background-color: var(--primary-color) ;
+    height: 53px;
+    
+}
+.mainbar navbar{
+    display: flex;
+    justify-content: space-between;
+}
+.mainbar img{
+    height: 50px;
+    border-radius: 10px;
+}
+.dopbar{
+    background-color: var(--black);
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+}
+.dopbar navbar{
+    display: flex;
+    justify-content:space-around;
+    align-items: center; 
+    gap: 10px;
+}
+.navbarbtn{
+    height: 43px;
+    width: 71px;
+    background-color: var(--black);
+    color: var(--white);
+    border: 1px solid var(--white);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.navbarbtn:hover{
+    background-color: var(--blue);
+}
