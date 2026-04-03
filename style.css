@@ -270,7 +270,11 @@ body{
     background-position: center;
     background-repeat: no-repeat;
     min-height: 1300px;
+    position: relative;
 }
 .buttondiv{
-
+    position: absolute;
+    left: 370px;
+    top: 560px;
+    
 }
